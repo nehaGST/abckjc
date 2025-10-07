@@ -1,0 +1,6 @@
+pytest
+selenium
+playwright
+requests
+pytest-html
+pytest-xdist

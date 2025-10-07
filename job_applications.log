@@ -1,0 +1,1292 @@
+2025-08-13 00:03:11,818 - Starting applications for linkedin
+2025-08-13 00:03:57,766 - CAPTCHA detected! Please solve manually.
+2025-08-13 00:04:57,769 - Logged into LinkedIn
+2025-08-13 00:05:19,453 - Processing LinkedIn job 1
+2025-08-13 00:05:19,560 - Job not relevant, skipping
+2025-08-13 00:05:19,560 - Processing LinkedIn job 2
+2025-08-13 00:05:19,587 - Job not relevant, skipping
+2025-08-13 00:05:19,588 - Processing LinkedIn job 3
+2025-08-13 00:05:19,618 - Job not relevant, skipping
+2025-08-13 00:05:19,619 - Processing LinkedIn job 4
+2025-08-13 00:05:19,650 - Job not relevant, skipping
+2025-08-13 00:05:19,650 - Processing LinkedIn job 5
+2025-08-13 00:05:19,681 - Job not relevant, skipping
+2025-08-13 00:05:22,441 - Driver closed for linkedin
+2025-08-13 00:05:24,676 - Starting applications for naukri
+2025-08-13 00:05:33,682 - Logged into Naukri
+2025-08-13 00:05:47,063 - Processing Naukri job 1
+2025-08-13 00:05:47,102 - No more jobs available
+2025-08-13 00:05:49,710 - Driver closed for naukri
+2025-08-13 00:05:52,289 - Starting applications for foundit
+2025-08-13 00:06:03,641 - WebDriver error on foundit: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=138.0.7204.185)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff689149a6a]
+	(No symbol) [0x0x7ff689136311]
+	(No symbol) [0x0x7ff68913627c]
+	(No symbol) [0x0x7ff689134a0c]
+	(No symbol) [0x0x7ff6891356cf]
+	(No symbol) [0x0x7ff6891442ee]
+	(No symbol) [0x0x7ff68915a2b1]
+	(No symbol) [0x0x7ff68916141a]
+	(No symbol) [0x0x7ff689135e6d]
+	(No symbol) [0x0x7ff6891599b3]
+	(No symbol) [0x0x7ff6891f0759]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:06:05,777 - Driver closed for foundit
+2025-08-13 00:06:08,107 - Starting applications for shine
+2025-08-13 00:06:22,474 - WebDriver error on shine: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff689149a6a]
+	(No symbol) [0x0x7ff6891a0406]
+	(No symbol) [0x0x7ff6891a06bc]
+	(No symbol) [0x0x7ff6891f3ac7]
+	(No symbol) [0x0x7ff6891c864f]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:06:24,875 - Driver closed for shine
+2025-08-13 00:06:26,957 - Starting applications for indeed
+2025-08-13 00:06:39,397 - WebDriver error on indeed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff689149a6a]
+	(No symbol) [0x0x7ff6891a0406]
+	(No symbol) [0x0x7ff6891a06bc]
+	(No symbol) [0x0x7ff6891f3ac7]
+	(No symbol) [0x0x7ff6891c864f]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:06:41,907 - Driver closed for indeed
+2025-08-13 00:06:45,999 - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000239EF812690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/7af8a96d9464659d344c51d2c5f96ed6
+2025-08-13 00:06:50,076 - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000239EF896140>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/7af8a96d9464659d344c51d2c5f96ed6
+2025-08-13 00:06:54,153 - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000239EF896CF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/7af8a96d9464659d344c51d2c5f96ed6
+2025-08-13 00:06:58,219 - Script execution completed
+2025-08-13 00:07:49,275 - Starting applications for linkedin
+2025-08-13 00:08:03,645 - Logged into LinkedIn
+2025-08-13 00:08:20,957 - Processing LinkedIn job 1
+2025-08-13 00:08:21,124 - Job not relevant, skipping
+2025-08-13 00:08:21,124 - Processing LinkedIn job 2
+2025-08-13 00:08:21,148 - Job not relevant, skipping
+2025-08-13 00:08:21,148 - Processing LinkedIn job 3
+2025-08-13 00:08:21,170 - Job not relevant, skipping
+2025-08-13 00:08:21,170 - Processing LinkedIn job 4
+2025-08-13 00:08:21,190 - Job not relevant, skipping
+2025-08-13 00:08:21,190 - Processing LinkedIn job 5
+2025-08-13 00:08:21,211 - Job not relevant, skipping
+2025-08-13 00:08:23,834 - Driver closed for linkedin
+2025-08-13 00:08:26,076 - Starting applications for naukri
+2025-08-13 00:08:28,885 - WebDriver error on naukri: Message: element not interactable
+  (Session info: chrome=138.0.7204.185)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff68914989c]
+	(No symbol) [0x0x7ff689199ad2]
+	(No symbol) [0x0x7ff689197867]
+	(No symbol) [0x0x7ff6891c860a]
+	(No symbol) [0x0x7ff689192d06]
+	(No symbol) [0x0x7ff6891c8820]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:08:31,382 - Driver closed for naukri
+2025-08-13 00:08:33,445 - Starting applications for foundit
+2025-08-13 00:08:48,181 - WebDriver error on foundit: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff689149a6a]
+	(No symbol) [0x0x7ff6891a0406]
+	(No symbol) [0x0x7ff6891a06bc]
+	(No symbol) [0x0x7ff6891f3ac7]
+	(No symbol) [0x0x7ff6891c864f]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:08:50,671 - Driver closed for foundit
+2025-08-13 00:08:52,837 - Starting applications for shine
+2025-08-13 00:09:07,250 - WebDriver error on shine: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff689149a6a]
+	(No symbol) [0x0x7ff6891a0406]
+	(No symbol) [0x0x7ff6891a06bc]
+	(No symbol) [0x0x7ff6891f3ac7]
+	(No symbol) [0x0x7ff6891c864f]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:09:09,758 - Driver closed for shine
+2025-08-13 00:09:11,768 - Starting applications for indeed
+2025-08-13 00:09:24,139 - WebDriver error on indeed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff689149a6a]
+	(No symbol) [0x0x7ff6891a0406]
+	(No symbol) [0x0x7ff6891a06bc]
+	(No symbol) [0x0x7ff6891f3ac7]
+	(No symbol) [0x0x7ff6891c864f]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:09:26,664 - Driver closed for indeed
+2025-08-13 00:09:30,738 - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001CAED1C2690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/1383f63d3a2a4a134a7879433518fcac
+2025-08-13 00:09:34,824 - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001CAED245370>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/1383f63d3a2a4a134a7879433518fcac
+2025-08-13 00:09:38,942 - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001CAED246CF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/1383f63d3a2a4a134a7879433518fcac
+2025-08-13 00:09:43,007 - Script execution completed
+2025-08-13 00:10:22,043 - Starting applications for linkedin
+2025-08-13 00:10:35,599 - Logged into LinkedIn
+2025-08-13 00:10:58,224 - Processing LinkedIn job 1
+2025-08-13 00:10:58,327 - Job not relevant, skipping
+2025-08-13 00:10:58,327 - Processing LinkedIn job 2
+2025-08-13 00:10:58,364 - Job not relevant, skipping
+2025-08-13 00:10:58,365 - Processing LinkedIn job 3
+2025-08-13 00:10:58,399 - Job not relevant, skipping
+2025-08-13 00:10:58,399 - Processing LinkedIn job 4
+2025-08-13 00:10:58,431 - Job not relevant, skipping
+2025-08-13 00:10:58,431 - Processing LinkedIn job 5
+2025-08-13 00:10:58,461 - Job not relevant, skipping
+2025-08-13 00:11:01,088 - Driver closed for linkedin
+2025-08-13 00:11:03,103 - Starting applications for naukri
+2025-08-13 00:11:07,204 - WebDriver error on naukri: Message: element not interactable
+  (Session info: chrome=138.0.7204.185)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff68914989c]
+	(No symbol) [0x0x7ff689199ad2]
+	(No symbol) [0x0x7ff689197867]
+	(No symbol) [0x0x7ff6891c860a]
+	(No symbol) [0x0x7ff689192d06]
+	(No symbol) [0x0x7ff6891c8820]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:11:09,623 - Driver closed for naukri
+2025-08-13 00:11:11,650 - Starting applications for foundit
+2025-08-13 00:11:26,577 - WebDriver error on foundit: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff689149a6a]
+	(No symbol) [0x0x7ff6891a0406]
+	(No symbol) [0x0x7ff6891a06bc]
+	(No symbol) [0x0x7ff6891f3ac7]
+	(No symbol) [0x0x7ff6891c864f]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:11:29,063 - Driver closed for foundit
+2025-08-13 00:11:31,021 - Starting applications for shine
+2025-08-13 00:11:44,954 - WebDriver error on shine: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff689149a6a]
+	(No symbol) [0x0x7ff6891a0406]
+	(No symbol) [0x0x7ff6891a06bc]
+	(No symbol) [0x0x7ff6891f3ac7]
+	(No symbol) [0x0x7ff6891c864f]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:11:47,495 - Driver closed for shine
+2025-08-13 00:11:49,564 - Starting applications for indeed
+2025-08-13 00:12:02,070 - WebDriver error on indeed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff68937e415+77285]
+	GetHandleVerifier [0x0x7ff68937e470+77376]
+	(No symbol) [0x0x7ff689149a6a]
+	(No symbol) [0x0x7ff6891a0406]
+	(No symbol) [0x0x7ff6891a06bc]
+	(No symbol) [0x0x7ff6891f3ac7]
+	(No symbol) [0x0x7ff6891c864f]
+	(No symbol) [0x0x7ff6891f087f]
+	(No symbol) [0x0x7ff6891c83e3]
+	(No symbol) [0x0x7ff689191521]
+	(No symbol) [0x0x7ff6891922b3]
+	GetHandleVerifier [0x0x7ff689661efd+3107021]
+	GetHandleVerifier [0x0x7ff68965c29d+3083373]
+	GetHandleVerifier [0x0x7ff68967bedd+3213485]
+	GetHandleVerifier [0x0x7ff68939884e+184862]
+	GetHandleVerifier [0x0x7ff6893a055f+216879]
+	GetHandleVerifier [0x0x7ff689387084+113236]
+	GetHandleVerifier [0x0x7ff689387239+113673]
+	GetHandleVerifier [0x0x7ff68936e298+11368]
+	BaseThreadInitThunk [0x0x7fffa57553e0+16]
+	RtlUserThreadStart [0x0x7fffa716485b+43]
+
+2025-08-13 00:12:04,922 - Driver closed for indeed
+2025-08-13 00:12:09,003 - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001DE78A12690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e42aa20b5314f37dbfda4ebe5063373f
+2025-08-13 00:12:13,096 - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001DE78A95370>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e42aa20b5314f37dbfda4ebe5063373f
+2025-08-13 00:12:17,171 - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001DE78A96CF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e42aa20b5314f37dbfda4ebe5063373f
+2025-08-13 00:12:21,259 - Script execution completed
+2025-08-13 00:34:29,529 - ERROR - Resume file not found: d:\Autoapply_Jobs\resume.pdf
+2025-09-08 20:31:35,838 - ERROR - Resume file not found: d:\Autoapply_Jobs\resume.pdf
+2025-09-08 20:37:41,840 - INFO - Starting applications for linkedin
+2025-09-08 20:37:41,841 - INFO - ====== WebDriver manager ======
+2025-09-08 20:37:43,808 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 20:37:44,449 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 20:37:45,034 - INFO - There is no [win64] chromedriver "140.0.7339.80" for browser google-chrome "140.0.7339" in cache
+2025-09-08 20:37:45,035 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 20:37:46,340 - INFO - WebDriver version 140.0.7339.80 selected
+2025-09-08 20:37:46,347 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/win32/chromedriver-win32.zip
+2025-09-08 20:37:46,348 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/win32/chromedriver-win32.zip
+2025-09-08 20:37:46,623 - INFO - Driver downloading response is 200
+2025-09-08 20:37:48,119 - INFO - Starting applications for linkedin
+2025-09-08 20:37:48,120 - INFO - ====== WebDriver manager ======
+2025-09-08 20:37:49,642 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 20:37:51,064 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 20:37:51,563 - INFO - There is no [win64] chromedriver "140.0.7339.80" for browser google-chrome "140.0.7339" in cache
+2025-09-08 20:37:51,565 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 20:37:53,072 - INFO - WebDriver version 140.0.7339.80 selected
+2025-09-08 20:37:53,079 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/win32/chromedriver-win32.zip
+2025-09-08 20:37:53,079 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/win32/chromedriver-win32.zip
+2025-09-08 20:37:53,413 - INFO - Driver downloading response is 200
+2025-09-08 20:38:33,180 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 20:38:37,901 - INFO - Driver has been saved in cache [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.80]
+2025-09-08 20:38:43,123 - INFO - WebDriver initialized successfully
+2025-09-08 20:38:51,095 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-08 20:38:51,763 - INFO - Driver has been saved in cache [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.80]
+2025-09-08 20:38:56,000 - INFO - WebDriver initialized successfully
+2025-09-08 20:39:06,308 - INFO - Logged into LinkedIn
+2025-09-08 20:39:50,801 - INFO - Processing LinkedIn job 1
+2025-09-08 20:39:50,983 - INFO - Job title: software test analyst (manual tester)
+software test analyst (manual tester)
+2025-09-08 20:39:57,997 - INFO - Easy Apply clicked
+2025-09-08 20:39:58,435 - WARNING - CAPTCHA detected! Please solve manually.
+2025-09-08 20:40:02,170 - INFO - Filled text field 'single-line-text-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4292103667-22787450700-phonenumber-nationalnumber'
+2025-09-08 20:40:02,927 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4292103667-22787450708-multiplechoice'
+2025-09-08 20:40:09,043 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4292103667-22787450700-phonenumber-country'
+2025-09-08 20:40:40,491 - INFO - Clicked Next button
+2025-09-08 20:40:56,021 - WARNING - Could not discard application
+2025-09-08 20:40:58,436 - INFO - Logged into LinkedIn
+2025-09-08 20:40:58,670 - ERROR - WebDriver error on linkedin: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0xa5d283+66419]
+	GetHandleVerifier [0x0xa5d2c4+66484]
+	(No symbol) [0x0x834a20]
+	(No symbol) [0x0x8718a3]
+	(No symbol) [0x0x8a0ed6]
+	(No symbol) [0x0x89c7bb]
+	(No symbol) [0x0x89bd43]
+	(No symbol) [0x0x8059ed]
+	(No symbol) [0x0x805f6e]
+	(No symbol) [0x0x80640d]
+	GetHandleVerifier [0x0xca5ec3+2461619]
+	GetHandleVerifier [0x0xca0f46+2441270]
+	GetHandleVerifier [0x0xa86222+234258]
+	GetHandleVerifier [0x0xa761e8+168664]
+	GetHandleVerifier [0x0xa7d18d+197245]
+	(No symbol) [0x0x8056a2]
+	(No symbol) [0x0x804eb9]
+	GetHandleVerifier [0x0xdd0fbc+3686572]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-08 20:41:00,813 - INFO - Driver closed for linkedin
+2025-09-08 20:41:00,814 - ERROR - Script failed: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0xa5d283+66419]
+	GetHandleVerifier [0x0xa5d2c4+66484]
+	(No symbol) [0x0x834a20]
+	(No symbol) [0x0x8718a3]
+	(No symbol) [0x0x8a0ed6]
+	(No symbol) [0x0x89c7bb]
+	(No symbol) [0x0x89bd43]
+	(No symbol) [0x0x8059ed]
+	(No symbol) [0x0x805f6e]
+	(No symbol) [0x0x80640d]
+	GetHandleVerifier [0x0xca5ec3+2461619]
+	GetHandleVerifier [0x0xca0f46+2441270]
+	GetHandleVerifier [0x0xa86222+234258]
+	GetHandleVerifier [0x0xa761e8+168664]
+	GetHandleVerifier [0x0xa7d18d+197245]
+	(No symbol) [0x0x8056a2]
+	(No symbol) [0x0x804eb9]
+	GetHandleVerifier [0x0xdd0fbc+3686572]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 09:57:30,390 - INFO - Starting applications for linkedin
+2025-09-09 09:57:30,391 - INFO - ====== WebDriver manager ======
+2025-09-09 09:57:32,199 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 09:57:32,897 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 09:57:33,477 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 09:57:34,909 - INFO - WebDriver version 140.0.7339.80 selected
+2025-09-09 09:57:34,916 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/win32/chromedriver-win32.zip
+2025-09-09 09:57:34,917 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.80/win32/chromedriver-win32.zip
+2025-09-09 09:57:35,328 - INFO - Driver downloading response is 200
+2025-09-09 09:57:44,135 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 09:57:44,856 - INFO - Driver has been saved in cache [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.80]
+2025-09-09 09:57:49,406 - INFO - WebDriver initialized successfully
+2025-09-09 09:58:02,745 - INFO - Logged into LinkedIn
+2025-09-09 09:58:24,965 - INFO - Processing LinkedIn job 1
+2025-09-09 09:58:25,078 - INFO - Job title: senior associate - software tester
+senior associate - software tester with verification
+2025-09-09 09:58:30,892 - INFO - Easy Apply clicked
+2025-09-09 09:58:34,771 - INFO - Filled text field 'single-line-text-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4295373761-22976617012-phonenumber-nationalnumber'
+2025-09-09 09:58:35,439 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4295373761-22976617004-multiplechoice'
+2025-09-09 09:58:38,685 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4295373761-22976617012-phonenumber-country'
+2025-09-09 09:58:48,979 - INFO - Application submitted successfully
+2025-09-09 09:59:06,290 - INFO - No Done button found
+2025-09-09 09:59:15,229 - INFO - Processing LinkedIn job 2
+2025-09-09 09:59:15,305 - INFO - Job title: software tester
+software tester
+2025-09-09 09:59:25,136 - INFO - Easy Apply clicked
+2025-09-09 09:59:43,686 - INFO - Clicked Review button
+2025-09-09 09:59:45,948 - INFO - Application submitted successfully
+2025-09-09 10:00:03,147 - INFO - No Done button found
+2025-09-09 10:00:12,480 - INFO - Processing LinkedIn job 3
+2025-09-09 10:00:12,610 - INFO - Job title: manual software tester
+manual software tester with verification
+2025-09-09 10:00:20,402 - INFO - Easy Apply clicked
+2025-09-09 10:00:24,170 - INFO - Filled text field 'single-line-text-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4295809132-15587981929-phonenumber-nationalnumber'
+2025-09-09 10:00:24,939 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4295809132-15587981937-multiplechoice'
+2025-09-09 10:00:25,449 - WARNING - Stale element in form filling, attempt 1/3
+2025-09-09 10:00:28,173 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4295809132-15587981977-multiplechoice'
+2025-09-09 10:00:33,748 - INFO - Application submitted successfully
+2025-09-09 10:00:50,929 - INFO - No Done button found
+2025-09-09 10:00:58,372 - INFO - Processing LinkedIn job 4
+2025-09-09 10:00:58,432 - INFO - Job title: quality assurance automation engineer
+quality assurance automation engineer with verification
+2025-09-09 10:01:04,238 - INFO - Easy Apply clicked
+2025-09-09 10:01:22,660 - INFO - Clicked Review button
+2025-09-09 10:01:25,090 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4290668935-23425669954-multiplechoice'
+2025-09-09 10:01:25,794 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4290668935-23425669962-multiplechoice'
+2025-09-09 10:01:26,485 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4290668935-24001598618-multiplechoice'
+2025-09-09 10:01:29,495 - INFO - Application submitted successfully
+2025-09-09 10:01:46,888 - INFO - No Done button found
+2025-09-09 10:01:54,783 - INFO - Processing LinkedIn job 5
+2025-09-09 10:01:55,138 - INFO - Job title: automation qa engineer
+automation qa engineer with verification
+2025-09-09 10:02:07,079 - INFO - Easy Apply clicked
+2025-09-09 10:02:10,940 - INFO - Filled text field 'single-line-text-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4296503381-23021544316-phonenumber-nationalnumber'
+2025-09-09 10:02:11,648 - INFO - Selected dropdown option for 'text-entity-list-form-component-formelement-urn-li-jobs-applyformcommon-easyapplyformelement-4296503381-23021544324-multiplechoice'
+2025-09-09 10:02:12,534 - WARNING - Stale element in form filling, attempt 1/3
+2025-09-09 10:02:23,302 - INFO - Application submitted successfully
+2025-09-09 10:02:40,477 - INFO - No Done button found
+2025-09-09 10:02:51,288 - INFO - Driver closed for linkedin
+2025-09-09 10:02:51,289 - INFO - Starting applications for naukri
+2025-09-09 10:02:51,291 - INFO - ====== WebDriver manager ======
+2025-09-09 10:02:52,540 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 10:02:53,612 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 10:02:54,084 - INFO - Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.80\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-09 10:02:56,493 - INFO - WebDriver initialized successfully
+2025-09-09 10:03:14,264 - WARNING - Login attempt 1/3 failed for Naukri: Message: element not interactable
+  (Session info: chrome=140.0.7339.80)
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384a20]
+	(No symbol) [0x0x3c91e2]
+	(No symbol) [0x0x3c78a4]
+	(No symbol) [0x0x3f101c]
+	(No symbol) [0x0x3c3e24]
+	(No symbol) [0x0x3f11d4]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:03:21,868 - WARNING - Login attempt 2/3 failed for Naukri: Message: element not interactable
+  (Session info: chrome=140.0.7339.80)
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384a20]
+	(No symbol) [0x0x3c91e2]
+	(No symbol) [0x0x3c78a4]
+	(No symbol) [0x0x3f101c]
+	(No symbol) [0x0x3c3e24]
+	(No symbol) [0x0x3f11d4]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:03:30,163 - WARNING - Login attempt 3/3 failed for Naukri: Message: element not interactable
+  (Session info: chrome=140.0.7339.80)
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384a20]
+	(No symbol) [0x0x3c91e2]
+	(No symbol) [0x0x3c78a4]
+	(No symbol) [0x0x3f101c]
+	(No symbol) [0x0x3c3e24]
+	(No symbol) [0x0x3f11d4]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:03:35,287 - ERROR - Failed to log into Naukri after maximum attempts
+2025-09-09 10:03:35,288 - ERROR - Skipping naukri due to login failure
+2025-09-09 10:03:37,692 - INFO - Driver closed for naukri
+2025-09-09 10:03:37,693 - INFO - Starting applications for foundit
+2025-09-09 10:03:37,693 - INFO - ====== WebDriver manager ======
+2025-09-09 10:03:38,919 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 10:03:39,420 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 10:03:39,855 - INFO - Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.80\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-09 10:03:41,593 - INFO - WebDriver initialized successfully
+2025-09-09 10:04:32,492 - WARNING - Login attempt 1/3 failed for Foundit: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384bd3]
+	(No symbol) [0x0x3ce958]
+	(No symbol) [0x0x3cecfb]
+	(No symbol) [0x0x415152]
+	(No symbol) [0x0x3f1064]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:05:48,470 - WARNING - Login attempt 2/3 failed for Foundit: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384bd3]
+	(No symbol) [0x0x3ce958]
+	(No symbol) [0x0x3cecfb]
+	(No symbol) [0x0x415152]
+	(No symbol) [0x0x3f1064]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:06:54,344 - WARNING - Login attempt 3/3 failed for Foundit: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384bd3]
+	(No symbol) [0x0x3ce958]
+	(No symbol) [0x0x3cecfb]
+	(No symbol) [0x0x415152]
+	(No symbol) [0x0x3f1064]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:06:59,490 - ERROR - Failed to log into Foundit after maximum attempts
+2025-09-09 10:06:59,490 - ERROR - Skipping foundit due to login failure
+2025-09-09 10:07:03,507 - INFO - Driver closed for foundit
+2025-09-09 10:07:03,508 - INFO - Starting applications for shine
+2025-09-09 10:07:03,508 - INFO - ====== WebDriver manager ======
+2025-09-09 10:07:04,709 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 10:07:05,161 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 10:07:05,572 - INFO - Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.80\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-09 10:07:07,257 - INFO - WebDriver initialized successfully
+2025-09-09 10:07:40,864 - WARNING - Login attempt 1/3 failed for Shine: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384bd3]
+	(No symbol) [0x0x3ce958]
+	(No symbol) [0x0x3cecfb]
+	(No symbol) [0x0x415152]
+	(No symbol) [0x0x3f1064]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:08:08,159 - WARNING - Login attempt 2/3 failed for Shine: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384bd3]
+	(No symbol) [0x0x3ce958]
+	(No symbol) [0x0x3cecfb]
+	(No symbol) [0x0x415152]
+	(No symbol) [0x0x3f1064]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:08:33,482 - WARNING - Login attempt 3/3 failed for Shine: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384bd3]
+	(No symbol) [0x0x3ce958]
+	(No symbol) [0x0x3cecfb]
+	(No symbol) [0x0x415152]
+	(No symbol) [0x0x3f1064]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:08:38,643 - ERROR - Failed to log into Shine after maximum attempts
+2025-09-09 10:08:38,643 - ERROR - Skipping shine due to login failure
+2025-09-09 10:08:41,087 - INFO - Driver closed for shine
+2025-09-09 10:08:41,088 - INFO - Starting applications for indeed
+2025-09-09 10:08:41,088 - INFO - ====== WebDriver manager ======
+2025-09-09 10:08:42,273 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 10:08:42,727 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-09 10:08:43,160 - INFO - Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.80\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-09 10:08:44,879 - INFO - WebDriver initialized successfully
+2025-09-09 10:09:01,623 - WARNING - Login attempt 1/3 failed for Indeed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384bd3]
+	(No symbol) [0x0x3ce958]
+	(No symbol) [0x0x3cecfb]
+	(No symbol) [0x0x415152]
+	(No symbol) [0x0x3f1064]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:09:22,766 - WARNING - Login attempt 2/3 failed for Indeed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384bd3]
+	(No symbol) [0x0x3ce958]
+	(No symbol) [0x0x3cecfb]
+	(No symbol) [0x0x415152]
+	(No symbol) [0x0x3f1064]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:09:43,790 - WARNING - Login attempt 3/3 failed for Indeed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x5ad283+66419]
+	GetHandleVerifier [0x0x5ad2c4+66484]
+	(No symbol) [0x0x384bd3]
+	(No symbol) [0x0x3ce958]
+	(No symbol) [0x0x3cecfb]
+	(No symbol) [0x0x415152]
+	(No symbol) [0x0x3f1064]
+	(No symbol) [0x0x4128a1]
+	(No symbol) [0x0x3f0e16]
+	(No symbol) [0x0x3c25ce]
+	(No symbol) [0x0x3c34a4]
+	GetHandleVerifier [0x0x7f5ec3+2461619]
+	GetHandleVerifier [0x0x7f0f46+2441270]
+	GetHandleVerifier [0x0x5d6222+234258]
+	GetHandleVerifier [0x0x5c61e8+168664]
+	GetHandleVerifier [0x0x5cd18d+197245]
+	GetHandleVerifier [0x0x5b55d8+100040]
+	GetHandleVerifier [0x0x5b5772+100450]
+	GetHandleVerifier [0x0x59f72a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-09 10:09:48,934 - ERROR - Failed to log into Indeed after maximum attempts
+2025-09-09 10:09:48,934 - ERROR - Skipping indeed due to login failure
+2025-09-09 10:09:51,394 - INFO - Driver closed for indeed
+2025-09-09 10:09:55,472 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F34FF19D90>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/62de89121cff1c87211a899ccb281b49
+2025-09-09 10:09:59,522 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F34FEF5040>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/62de89121cff1c87211a899ccb281b49
+2025-09-09 10:10:03,584 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F34FEF4F30>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/62de89121cff1c87211a899ccb281b49
+2025-09-09 10:10:07,633 - INFO - Script execution completed
+2025-09-10 11:17:03,283 - INFO - Starting applications for linkedin
+2025-09-10 11:17:03,284 - INFO - ====== WebDriver manager ======
+2025-09-10 11:17:05,113 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:17:05,632 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:17:05,846 - INFO - There is no [win64] chromedriver "140.0.7339.82" for browser google-chrome "140.0.7339" in cache
+2025-09-10 11:17:05,846 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:17:06,510 - INFO - WebDriver version 140.0.7339.82 selected
+2025-09-10 11:17:06,515 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.82/win32/chromedriver-win32.zip
+2025-09-10 11:17:06,515 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.82/win32/chromedriver-win32.zip
+2025-09-10 11:17:06,780 - INFO - Driver downloading response is 200
+2025-09-10 11:17:21,807 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:17:23,744 - INFO - Driver has been saved in cache [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.82]
+2025-09-10 11:17:29,666 - INFO - WebDriver initialized successfully
+2025-09-10 11:18:10,016 - WARNING - CAPTCHA detected! Please solve manually.
+2025-09-10 11:19:10,017 - INFO - Logged into LinkedIn
+2025-09-10 11:19:44,575 - INFO - Processing LinkedIn job 1
+2025-09-10 11:19:44,698 - INFO - Job title: quality assurance automation engineer
+quality assurance automation engineer
+2025-09-10 11:19:50,997 - INFO - Easy Apply clicked
+2025-09-10 11:19:57,666 - INFO - Application submitted successfully
+2025-09-10 11:20:02,107 - INFO - Clicked Done on confirmation
+2025-09-10 11:20:09,025 - INFO - Processing LinkedIn job 2
+2025-09-10 11:20:09,105 - INFO - Job title: test automation engineer (selenium)
+test automation engineer (selenium) with verification
+2025-09-10 11:20:15,098 - INFO - Easy Apply clicked
+2025-09-10 11:20:22,278 - INFO - Application submitted successfully
+2025-09-10 11:20:25,244 - INFO - Clicked Done on confirmation
+2025-09-10 11:20:34,480 - INFO - Processing LinkedIn job 3
+2025-09-10 11:20:34,587 - INFO - Job title: quality assurance specialist
+quality assurance specialist with verification
+2025-09-10 11:20:37,788 - ERROR - Unexpected error processing LinkedIn job 3: Message: element click intercepted: Element <div data-job-id="4294588151" class="display-flex job-card-container relative job-card-list
+        job-card-container--clickable
+        
+        job-card-list--underline-title-on-hover jobs-search-results-list__list-item--active jobs-search-two-pane__job-card-container--viewport-tracking-2" aria-current="page">...</div> is not clickable at point (448, 239). Other element would receive the click: <span aria-hidden="true">...</span>
+  (Session info: chrome=140.0.7339.80)
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf54e40]
+	(No symbol) [0x0xf531a3]
+	(No symbol) [0x0xf50c57]
+	(No symbol) [0x0xf4fedd]
+	(No symbol) [0x0xf443c5]
+	(No symbol) [0x0xf7101c]
+	(No symbol) [0x0xf43e24]
+	(No symbol) [0x0xf711d4]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:20:40,058 - INFO - Processing LinkedIn job 4
+2025-09-10 11:20:40,203 - INFO - Job title: quality assurance consultant
+quality assurance consultant
+2025-09-10 11:20:43,329 - ERROR - Unexpected error processing LinkedIn job 4: Message: element click intercepted: Element <div data-job-id="4291215654" class="display-flex job-card-container relative job-card-list
+        job-card-container--clickable
+        
+        job-card-list--underline-title-on-hover  jobs-search-two-pane__job-card-container--viewport-tracking-3">...</div> is not clickable at point (448, 239). Other element would receive the click: <label for="single-line-text-form-component-formElement-urn-li-jobs-applyformcommon-easyApplyFormElement-4294588151-22933711860-numeric" class="artdeco-text-input--label">...</label>
+  (Session info: chrome=140.0.7339.80)
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf54e40]
+	(No symbol) [0x0xf531a3]
+	(No symbol) [0x0xf50c57]
+	(No symbol) [0x0xf4fedd]
+	(No symbol) [0x0xf443c5]
+	(No symbol) [0x0xf7101c]
+	(No symbol) [0x0xf43e24]
+	(No symbol) [0x0xf711d4]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:20:45,606 - INFO - Processing LinkedIn job 5
+2025-09-10 11:20:45,807 - INFO - Job title: test engineer
+test engineer
+2025-09-10 11:20:45,807 - INFO - Job not relevant, skipping
+2025-09-10 11:20:50,401 - INFO - Driver closed for linkedin
+2025-09-10 11:20:50,401 - INFO - Starting applications for naukri
+2025-09-10 11:20:50,401 - INFO - ====== WebDriver manager ======
+2025-09-10 11:20:52,156 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:20:56,184 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:20:56,839 - INFO - Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.82\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-10 11:20:59,138 - INFO - WebDriver initialized successfully
+2025-09-10 11:21:32,444 - WARNING - Login attempt 1/3 failed for Naukri: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:22:08,883 - WARNING - Login attempt 2/3 failed for Naukri: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:22:35,603 - WARNING - Login attempt 3/3 failed for Naukri: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:22:40,939 - ERROR - Failed to log into Naukri after maximum attempts
+2025-09-10 11:22:40,941 - ERROR - Skipping naukri due to login failure
+2025-09-10 11:22:43,641 - INFO - Driver closed for naukri
+2025-09-10 11:22:43,642 - INFO - Starting applications for foundit
+2025-09-10 11:22:43,643 - INFO - ====== WebDriver manager ======
+2025-09-10 11:22:45,279 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:22:45,737 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:22:46,665 - INFO - Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.82\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-10 11:22:48,721 - INFO - WebDriver initialized successfully
+2025-09-10 11:23:14,151 - WARNING - Login attempt 1/3 failed for Foundit: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:23:37,768 - WARNING - Login attempt 2/3 failed for Foundit: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:24:02,965 - WARNING - Login attempt 3/3 failed for Foundit: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:24:08,324 - ERROR - Failed to log into Foundit after maximum attempts
+2025-09-10 11:24:08,325 - ERROR - Skipping foundit due to login failure
+2025-09-10 11:24:10,950 - INFO - Driver closed for foundit
+2025-09-10 11:24:10,950 - INFO - Starting applications for shine
+2025-09-10 11:24:10,950 - INFO - ====== WebDriver manager ======
+2025-09-10 11:24:12,605 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:24:12,849 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:24:13,057 - INFO - Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.82\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-10 11:24:14,890 - INFO - WebDriver initialized successfully
+2025-09-10 11:24:32,965 - WARNING - Login attempt 1/3 failed for Shine: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:24:55,232 - WARNING - Login attempt 2/3 failed for Shine: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:25:16,599 - WARNING - Login attempt 3/3 failed for Shine: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:25:22,158 - ERROR - Failed to log into Shine after maximum attempts
+2025-09-10 11:25:22,159 - ERROR - Skipping shine due to login failure
+2025-09-10 11:25:24,732 - INFO - Driver closed for shine
+2025-09-10 11:25:24,733 - INFO - Starting applications for indeed
+2025-09-10 11:25:24,733 - INFO - ====== WebDriver manager ======
+2025-09-10 11:25:26,432 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:25:26,717 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-10 11:25:28,396 - INFO - Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\140.0.7339.82\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-10 11:25:30,396 - INFO - WebDriver initialized successfully
+2025-09-10 11:25:47,272 - WARNING - Login attempt 1/3 failed for Indeed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:26:08,858 - WARNING - Login attempt 2/3 failed for Indeed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:26:30,288 - WARNING - Login attempt 3/3 failed for Indeed: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x112d2a3+66419]
+	GetHandleVerifier [0x0x112d2e4+66484]
+	(No symbol) [0x0xf04bd3]
+	(No symbol) [0x0xf4e958]
+	(No symbol) [0x0xf4ecfb]
+	(No symbol) [0x0xf95152]
+	(No symbol) [0x0xf71064]
+	(No symbol) [0x0xf928a1]
+	(No symbol) [0x0xf70e16]
+	(No symbol) [0x0xf425ce]
+	(No symbol) [0x0xf434a4]
+	GetHandleVerifier [0x0x1375ee3+2461619]
+	GetHandleVerifier [0x0x1370f66+2441270]
+	GetHandleVerifier [0x0x1156242+234258]
+	GetHandleVerifier [0x0x1146208+168664]
+	GetHandleVerifier [0x0x114d1ad+197245]
+	GetHandleVerifier [0x0x11355f8+100040]
+	GetHandleVerifier [0x0x1135792+100450]
+	GetHandleVerifier [0x0x111f74a+10266]
+	BaseThreadInitThunk [0x0x772c6839+25]
+	RtlGetFullPathName_UEx [0x0x777e906f+1215]
+	RtlGetFullPathName_UEx [0x0x777e903d+1165]
+
+2025-09-10 11:26:35,599 - ERROR - Failed to log into Indeed after maximum attempts
+2025-09-10 11:26:35,599 - ERROR - Skipping indeed due to login failure
+2025-09-10 11:26:38,359 - INFO - Driver closed for indeed
+2025-09-10 11:26:42,422 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F0B7649FD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/72979fb0b9c7c2d8e6fed16f20d9bf48
+2025-09-10 11:26:46,514 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F0B7628E20>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/72979fb0b9c7c2d8e6fed16f20d9bf48
+2025-09-10 11:26:50,595 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F0B7629150>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/72979fb0b9c7c2d8e6fed16f20d9bf48
+2025-09-10 11:26:54,679 - INFO - Script execution completed
